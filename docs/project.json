@@ -1,0 +1,33 @@
+{
+  "title": "Loan Approval Prediction",
+  "tagline": "Comparing seven supervised classifiers, from decision trees to XGBoost and a neural network, on predicting loan approval.",
+  "year": 2025,
+  "context": "University course (FEUP – LEIC, Artificial Intelligence, 3rd year)",
+  "team": [
+    { "name": "Alexandre Costa", "role": "Developer" },
+    { "name": "Diana Nunes", "role": "Developer" },
+    { "name": "Sofia Gonçalves", "role": "Developer" }
+  ],
+  "myRole": "Team member on a three-person team: data analysis, model training and evaluation",
+  "tags": ["machine-learning", "data-science", "python", "university"],
+  "tech": ["Python", "Jupyter", "pandas", "NumPy", "scikit-learn", "XGBoost", "TensorFlow/Keras", "matplotlib", "seaborn"],
+  "highlights": [
+    "Seven classifiers (Decision Tree, Random Forest, AdaBoost, XGBoost, k-NN, Neural Network, SVM) compared on about 58k loan applications",
+    "Best results: XGBoost reached 0.959 accuracy, AdaBoost 0.945 AUC",
+    "Stratified 10-fold cross-validation, grid-search tuning, ROC/AUC and learning curves for every model",
+    "Feature selection experiments with SelectKBest and RFE",
+    "Keras neural network wrapped as a scikit-learn estimator so it shares the same evaluation pipeline as the other models"
+  ],
+  "media": {
+    "hero": "",
+    "thumbnail": "",
+    "screenshots": [],
+    "clips": []
+  },
+  "links": {
+    "repo": "https://github.com/alexandre2004costa/IA_project2",
+    "video": "",
+    "demo": "",
+    "report": ""
+  }
+}
